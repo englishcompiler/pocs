@@ -1,0 +1,118 @@
+{
+ "neutrino-2": [
+  {
+   "ttft": 0.4,
+   "tps": 56.8,
+   "n": 220,
+   "ptok": 83,
+   "task": "code1"
+  },
+  {
+   "ttft": 0.45,
+   "tps": 55.5,
+   "n": 220,
+   "ptok": 85,
+   "task": "devops1"
+  },
+  {
+   "ttft": 0.37,
+   "tps": 51.2,
+   "n": 220,
+   "ptok": 73,
+   "task": "sec1"
+  },
+  {
+   "ttft": 9.92,
+   "tps": 48.0,
+   "n": 220,
+   "ptok": 3922,
+   "task": "log4k1"
+  },
+  {
+   "ttft": 0.4,
+   "tps": 52.7,
+   "n": 220,
+   "ptok": 83,
+   "task": "code2"
+  },
+  {
+   "ttft": 0.46,
+   "tps": 53.8,
+   "n": 220,
+   "ptok": 85,
+   "task": "devops2"
+  },
+  {
+   "ttft": 0.37,
+   "tps": 49.2,
+   "n": 220,
+   "ptok": 73,
+   "task": "sec2"
+  },
+  {
+   "ttft": 9.99,
+   "tps": 51.8,
+   "n": 220,
+   "ptok": 3922,
+   "task": "log4k2"
+  }
+ ],
+ "inkling-2bit": [
+  {
+   "ttft": 0.67,
+   "tps": 51.8,
+   "n": 220,
+   "ptok": 64,
+   "task": "code1"
+  },
+  {
+   "ttft": 0.73,
+   "tps": 50.2,
+   "n": 220,
+   "ptok": 66,
+   "task": "devops1"
+  },
+  {
+   "ttft": 0.8,
+   "tps": 39.7,
+   "n": 220,
+   "ptok": 54,
+   "task": "sec1"
+  },
+  {
+   "ttft": 4.66,
+   "tps": 63.1,
+   "n": 220,
+   "ptok": 3903,
+   "task": "log4k1"
+  },
+  {
+   "ttft": 0.79,
+   "tps": 49.4,
+   "n": 220,
+   "ptok": 64,
+   "task": "code2"
+  },
+  {
+   "ttft": 0.78,
+   "tps": 45.7,
+   "n": 220,
+   "ptok": 66,
+   "task": "devops2"
+  },
+  {
+   "ttft": 0.83,
+   "tps": 39.4,
+   "n": 220,
+   "ptok": 54,
+   "task": "sec2"
+  },
+  {
+   "ttft": 4.98,
+   "tps": 48.2,
+   "n": 220,
+   "ptok": 3903,
+   "task": "log4k2"
+  }
+ ]
+}
